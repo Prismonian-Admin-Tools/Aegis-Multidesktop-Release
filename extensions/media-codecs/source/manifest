@@ -1,0 +1,8 @@
+id=media-codecs
+name=Media Codecs
+version=7.1.2
+publisher=Aegis
+description=H.264 video and AAC sound for Windhawk. Patented in some countries, where using them may need a licence.
+kind=addon
+icon=music
+suite=Default

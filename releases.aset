@@ -1,0 +1,19 @@
+aegis releases 1
+
+# What Aegis's Updates app reads. A release of Aegis itself is a "system" block:
+#
+#   system beta
+#       version: 0.3.9
+#       file: https://github.com/Prismonian-Admin-Tools/Aegis-Multidesktop-Release/releases/download/v0.3.9/aegis-0.3.9.upd
+#       size: (bytes)
+#       sha256: (of the file)
+#       notes: What changed, in a sentence or two.
+
+extension media-codecs
+    name: Media Codecs
+    for: windhawk
+    version: 7.1.2
+    file: extensions/media-codecs/media-codecs-7.1.2.aip
+    size: 2929573
+    sha256: 2e52916e383d95d35092b3993ce923d649e0e6a8252fd789ffcc0fe781cbf086
+    notes: H.264 video and AAC sound for Windhawk. Patented in some countries, where using them may need a licence.
