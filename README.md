@@ -1,6 +1,6 @@
 # Aegis releases
 
-Downloads for [Aegis](https://github.com/Prismonian-Admin-Tools/Aegis-Multidesktop-Release): system updates and
+Downloads for the Aegis operating system: system updates and
 extensions.
 
 ## Extensions for Windhawk
